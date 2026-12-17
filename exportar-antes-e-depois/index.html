@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f5efef" />
+    <title>Antes e Depois | Parreira Lasmar Odontologia</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <main class="before-after-section">
+      <div class="container">
+        <div class="section-kicker">
+          <span>CASOS CLÍNICOS</span>
+          <span class="section-note">arraste para comparar</span>
+        </div>
+
+        <div class="section-heading">
+          <h1>Antes e <em>depois.</em></h1>
+          <p>Use o controle deslizante para comparar cada registro.</p>
+        </div>
+
+        <div class="before-after-grid" id="comparison-cases"></div>
+        <noscript>Ative o JavaScript para visualizar os comparadores.</noscript>
+
+        <p class="disclaimer">
+          As imagens foram apenas alinhadas por rotação, escala, posição e recorte para facilitar a comparação.
+          Cada caso é individual e os resultados podem variar.
+        </p>
+      </div>
+    </main>
+
+    <template id="comparison-card">
+      <article class="comparison-card">
+        <h2 class="case-title"></h2>
+        <div class="comparison-stage">
+          <img class="comparison-image comparison-after" draggable="false" loading="lazy" width="768" height="509" />
+          <div class="comparison-before">
+            <img class="comparison-image" draggable="false" loading="lazy" width="768" height="509" />
+          </div>
+          <input class="comparison-control" type="range" min="0" max="100" value="50" />
+          <span class="comparison-label comparison-label-before" aria-hidden="true">Antes</span>
+          <span class="comparison-label comparison-label-after" aria-hidden="true">Depois</span>
+          <span class="comparison-divider" aria-hidden="true"></span>
+          <span class="comparison-handle" aria-hidden="true"><span>↔</span></span>
+        </div>
+      </article>
+    </template>
+  </body>
+</html>
